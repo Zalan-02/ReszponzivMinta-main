@@ -96,3 +96,19 @@ footer {
     font-size: 14px;
     margin-top: 40px;
 }
+
+@media screen and (max-width: 600px;)
+{
+    nav ul li {
+        display: block;
+        margin: 2vh 0;
+    }
+    .content, .sidebar{
+        width: 100%;
+    }
+
+    .sidebar {
+        float: none;
+        margin: 3vh 0;
+    }
+}
